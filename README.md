@@ -9,15 +9,22 @@ Input csv (via stdin):
 Color,Shape,Animal
 Blue,Rectangle,Lion
 Red,Circle,Tigre
-Yello,Triangle,Dolphin
+Yellow,Triangle,Dolphin
 ```
 
 Output:
 ```csv
-| Color | Shape     | Animal  |
-| ----- | --------- | ------- |
-| Blue  | Rectangle | Lion    |
-| Red   | Circle    | Tigre   |
-| Yello | Triangle  | Dolphin |
+| Color | Shape | Animal |
+| :--- | :--- | :--- |
+| Blue | Rectangle | Lion |
+| Red | Circle | Tigre |
+| Yellow | Triangle | Dolphin |
 ```
 
+Rendered result:
+
+| Color | Shape | Animal |
+| :--- | :--- | :--- |
+| Blue | Rectangle | Lion |
+| Red | Circle | Tigre |
+| Yellow | Triangle | Dolphin |
